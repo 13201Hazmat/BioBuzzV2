@@ -1,6 +1,7 @@
 repositories {
     mavenCentral()
     maven { url 'https://repo.dairy.foundation/releases/'}
+    maven { url 'https://central.sonatype.com/repository/maven-snapshots/' }
     google() // Needed for androidx
 }
 
@@ -15,6 +16,17 @@ dependencies {
     implementation 'org.firstinspires.ftc:Vision:12.0.0'
     implementation 'androidx.appcompat:appcompat:1.2.0'
 
+    // PEDRO + IVY
     implementation 'com.pedropathing:revhub:3.0.2'
     implementation 'com.pedropathing:tuning:1.0.3'
+    implementation 'com.pedropathing.ivy:pedro:1.1.1'
+
+    // NEXTFTC
+    implementation 'dev.nextftc.v2:robot:0.4.0'
+
+    // MARROW
+    implementation 'com.skeletonarmyftc.marrow:core:1.2.5'
+
+    //SLOTH + PANELS
+    implementation("dev.frozenmilk.sinister:Sloth:0.3.2")
 }
