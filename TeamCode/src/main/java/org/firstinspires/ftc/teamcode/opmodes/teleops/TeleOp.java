@@ -71,5 +71,9 @@ public class TeleOp extends NextOpMode {
 		robot.setDebugEnabled(
 			gamepad1.left_trigger > 0.2 || gamepad2.left_trigger > 0.2
 		);
+
+		if (robot.getTransfer().isFull()){
+			gamepad1.rumble(200);
+		}
 	}
 }
