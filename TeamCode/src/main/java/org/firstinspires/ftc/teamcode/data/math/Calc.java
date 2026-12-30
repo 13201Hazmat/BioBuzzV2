@@ -90,7 +90,7 @@ public class Calc {
 		if (velocityVector.magnitude() < 1) return robotPose;
 		Vector virtualVector = robotVector;
 		for (int i = 0; i < ITERATIONS; i++) {
-			double airTime = 0; // getAirTime(virtualVector);
+			double airTime = getAirTime(virtualVector);
 			virtualVector = robotVector.plus(velocityVector.times(airTime));
 		}
 		return virtualVector.toVector2D().toPose(robotPose.heading());
