@@ -11,11 +11,15 @@ import dev.nextftc.hardware.sensors.NextIMU;
 
 public class Hardware {
 	private static final double SERVO_CACHE_TOLERANCE = 0.001;
+	public static final String fl = "frontLeft";
+	public static final String fr = "frontRight";
+	public static final String bl = "backLeft";
+	public static final String br = "backRight";
 
-	public static final NextMotor frontLeft = new NextMotor("frontLeft");
-	public static final NextMotor frontRight = new NextMotor("frontRight");
-	public static final NextMotor backLeft = new NextMotor("backLeft");
-	public static final NextMotor backRight = new NextMotor("backRight");
+	public static final NextMotor frontLeft = new NextMotor(fl);
+	public static final NextMotor frontRight = new NextMotor(fr);
+	public static final NextMotor backLeft = new NextMotor(bl);
+	public static final NextMotor backRight = new NextMotor(br);
 
 	public static final NextMotor intakeMotor = new NextMotor(RobotController.controlHub(), 0);
 	public static final NextMotor transferMotor = new NextMotor(RobotController.controlHub(), 0);
